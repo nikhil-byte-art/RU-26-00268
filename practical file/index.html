@@ -3,30 +3,48 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nikhil Kumar | Personal Profile</title>
+  <meta name="description" content="Personal portfolio of Nikhil Kumar, a web development student.">
+  <title>Nikhil Kumar | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <!-- Personal profile practical: Unit 1 HTML Fundamentals -->
-  <header>
-    <h1>Nikhil Kumar</h1>
-    <p>Student | Web Development Learner</p>
+  <header class="topbar">
+    <a class="brand" href="#home">NK<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
   </header>
   <main>
-    <section>
-      <h2>About Me</h2>
-      <p>Hello! My name is <b>Nikhil Kumar</b>. I am a student who enjoys learning about computers, technology, and web development. I like building useful webpages and improving my programming skills.</p>
-      <p><i>My goal is to become a skilled web developer</i> and create projects that solve real problems. I believe in <u>continuous learning and practice</u>.</p>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Nikhil Kumar</h1>
+        <h2>Student &amp; Aspiring Web Developer</h2>
+        <p>I enjoy learning how the web works and building clean, responsive and useful digital experiences.</p>
+        <a class="primary-link" href="#contact">Get in touch</a>
+      </div>
+      <div class="hero-art" aria-label="Decorative initials NK"><span>NK</span><i></i><b></b></div>
     </section>
-    <section>
-      <h2>Educational Qualifications</h2>
-      <ol>
-        <li>Secondary School Education</li>
-        <li>Higher Secondary School Education</li>
-        <li>Undergraduate Studies – Computer Science / Related Course</li>
-      </ol>
-      <p><small>Update these entries with your exact school, board, course and year before submission.</small></p>
+    <section class="section" id="about">
+      <p class="eyebrow">GET TO KNOW ME</p><h2>About Me</h2>
+      <p>I am a student interested in web technologies and problem-solving. I am currently developing my skills in HTML, CSS and JavaScript through practical projects.</p>
+    </section>
+    <section class="section" id="education">
+      <p class="eyebrow">MY LEARNING</p><h2>Education</h2>
+      <div class="info-card"><h3>Undergraduate Studies</h3><p>Rungta International Skills University, Bhilai</p><span>Computer Science / Related Course · Update with your exact programme and year</span></div>
+    </section>
+    <section class="section" id="skills">
+      <p class="eyebrow">WHAT I'M LEARNING</p><h2>Skills</h2>
+      <div class="skill-list"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span><span>GitHub</span></div>
+    </section>
+    <section class="section contact-section" id="contact">
+      <p class="eyebrow">SAY HELLO</p><h2>Contact</h2>
+      <p>I'd be happy to connect about learning and web development.</p>
+      <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>
+      <p class="small-note">Replace this sample email address with your real email before publishing.</p>
     </section>
   </main>
-  <footer>Unit 1 Practical · HTML Fundamentals</footer>
+  <footer>© <span id="year"></span> Nikhil Kumar · Personal Portfolio</footer>
 </body>
 </html>
